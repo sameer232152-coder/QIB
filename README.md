@@ -1,213 +1,72 @@
-# 🧠 Autocomplete and Autocorrect Data Analytics
+# Data Analytics & Machine Learning Portfolio
 
-## 📌 Project Overview
+A collection of Jupyter Notebook projects and supporting PDF reports covering data cleaning, exploratory analysis, natural language processing, classification, and regression.
 
-This project implements and evaluates **Autocomplete** and **Autocorrect** systems using Natural Language Processing (NLP) techniques in Python. The objective is to analyze the efficiency and accuracy of text prediction and spelling correction by building frequency-based n-gram models and edit-distance-based spell correction algorithms.
+> **Repository note:** This repository groups multiple learning and internship projects in one place. Each notebook is a separate case study. Open the notebook to review its dataset preparation, analysis, code, and outputs.
 
-The project demonstrates the complete NLP workflow, including text preprocessing, language modeling, spelling correction, evaluation metrics, and visualization.
+## Project index
 
----
+| Project | Focus | Notebook | Report |
+|---|---|---|---|
+| Autocomplete & Autocorrect Analytics | NLP, text suggestion and spelling correction | [Open notebook](Autocomplete_Autocorrect_Analytics.ipynb) | [PDF](Autocomplete-Autocorrect-Analytics.pdf) |
+| Customer Segmentation Analysis | Customer behaviour and segmentation | [Open notebook](Customer_Segmentation_Analysis.ipynb) | [PDF](Customer%20Segmentation%20Analysis.pdf) |
+| Data Cleaning | Data preparation and quality checks | [Open notebook](Data_Cleaning.ipynb) | [PDF](Data%20Cleaning.pdf) |
+| Fraud Detection | Fraud-related data analysis / modelling | [Open notebook](Fraud_Detection.ipynb) | [PDF](Fraud-Detection.pdf) |
+| Google Play Store Analysis | App-market data exploration | Notebooks/report file to be reviewed | [PDF](Google-Play-Store-Analysis.pdf) |
+| Sentiment Analysis | Text sentiment analysis | [Open notebook](Sentiment.ipynb) | [PDF](Sentiment.pdf) |
+| Wine Quality Prediction | Predictive modelling | [Open notebook](Wine_Quality_Prediction.ipynb) | [PDF](Wine-Quality-Prediction.pdf) |
+| House Price Prediction | Regression / price estimation | Notebook not currently listed | [PDF](Predicting%20House%20Prices.pdf) |
 
-## 🎯 Objectives
+## Skills and tools represented
 
-* Build an autocomplete system using Bigram/Trigram language models.
-* Implement an autocorrect system using edit-distance techniques.
-* Compare different approaches for text prediction and spelling correction.
-* Evaluate model performance using Precision and Recall.
-* Visualize word frequency distributions and autocorrect performance.
+- **Python:** notebook-based data analysis and experimentation.
+- **Jupyter Notebook:** reproducible, cell-by-cell project workflows.
+- **Data analytics:** data cleaning, exploration, interpretation, and reporting.
+- **Machine learning:** classification, regression, and prediction topics across selected case studies.
+- **Natural language processing:** autocomplete, autocorrect, and sentiment analysis topics.
 
----
+Specific libraries and model choices vary by notebook. Please refer to each notebook's imports and implementation rather than assuming every project uses the same stack.
 
-## 🛠️ Tech Stack
-
-* Python
-* Pandas
-* NLTK
-* PySpellChecker
-* TextDistance
-* Collections
-* Matplotlib
-* Seaborn
-* Jupyter Notebook / Google Colab
-
----
-
-## 📂 Dataset
-
-A large text corpus is used for training the autocomplete model.
-
-Recommended sources include:
-
-* Project Gutenberg Books
-* Wikipedia Text Corpus
-* Enron Email Dataset
-* Other publicly available NLP text datasets
-
----
-
-## ✨ Features
-
-* Text preprocessing
-
-  * Lowercasing
-  * Tokenization
-  * Punctuation removal
-  * Stopword removal
-
-* Frequency-based Bigram/Trigram Autocomplete
-
-* Edit-distance-based Autocorrect
-
-* Top 3 autocomplete predictions for user prefixes
-
-* Evaluation using:
-
-  * Precision
-  * Recall
-
-* Comparison of multiple approaches
-
-* Visualization of:
-
-  * Top 20 most frequent words
-  * Confusion Matrix
-
-* Performance discussion and limitations
-
----
-
-## 📊 Project Workflow
-
-1. Load text corpus
-2. Clean and preprocess text
-3. Tokenize text
-4. Remove stopwords and punctuation
-5. Build Bigram/Trigram language model
-6. Generate autocomplete predictions
-7. Build autocorrect system
-8. Test with misspelled words
-9. Evaluate performance
-10. Visualize results
-11. Compare algorithms
-12. Draw conclusions
-
----
-
-## 📈 Evaluation Metrics
-
-The following metrics are used to evaluate the models:
-
-* Accuracy
-* Precision
-* Recall
-* Confusion Matrix
-
----
-
-## 📷 Visualizations
-
-The project includes:
-
-* Word Frequency Bar Chart
-* Confusion Matrix
-* Autocomplete Prediction Examples
-* Autocorrect Accuracy Results
-
----
-
-## 🚀 How to Run
-
-1. Clone the repository.
-
-```bash
-git clone https://github.com/your-username/Autocomplete-Autocorrect-Analytics.git
-```
-
-2. Install dependencies.
-
-```bash
-pip install -r requirements.txt
-```
-
-3. Open the notebook in Google Colab or Jupyter Notebook.
-
-4. Run all cells in sequence.
-
----
-
-## 📁 Project Structure
+## Repository structure
 
 ```text
-Autocomplete-Autocorrect-Analytics/
-│
-├── Autocomplete_Autocorrect.ipynb
-├── corpus.txt
-├── README.md
-├── requirements.txt
-└── images/
+QIB/
+├── Autocomplete_Autocorrect_Analytics.ipynb
+├── Customer_Segmentation_Analysis.ipynb
+├── Data_Cleaning.ipynb
+├── Fraud_Detection.ipynb
+├── Sentiment.ipynb
+├── Wine_Quality_Prediction.ipynb
+├── *.pdf
+└── README.md
 ```
 
----
+## How to explore
 
-## 📦 Requirements
+1. Open a notebook using the links in the project index.
+2. Read the project objective and dataset description first.
+3. Run cells from top to bottom in Jupyter Notebook or Google Colab.
+4. Review charts, evaluation outputs, and conclusions.
+5. Refer to the corresponding PDF when you need the report format.
 
-* Python 3.x
-* pandas
-* nltk
-* pyspellchecker
-* textdistance
-* matplotlib
-* seaborn
-
-Install all dependencies using:
+### Run locally
 
 ```bash
-pip install -r requirements.txt
+git clone https://github.com/sameer232152-coder/QIB.git
+cd QIB
+python -m pip install jupyter pandas numpy matplotlib seaborn scikit-learn nltk
+jupyter notebook
 ```
 
----
+Install any additional package requested by an individual notebook. Dataset files may need to be supplied separately if they are not included in the repository.
 
-## 💡 Results
+## About
 
-* Successfully implemented a frequency-based autocomplete model.
-* Developed an edit-distance-based autocorrect system.
-* Compared different prediction and correction approaches.
-* Evaluated performance using Precision and Recall.
-* Visualized word frequencies and autocorrect outcomes.
+Maintained by **Sameer Pramanik** as a portfolio of data analytics and machine-learning learning work.
 
----
-
-## ⚠️ Limitations
-
-* N-gram models rely only on local context.
-* Performance depends heavily on the training corpus.
-* Spell correction cannot fully understand sentence context.
-* The implementation is not personalized to individual users.
-* Transformer-based language models generally outperform traditional n-gram approaches.
+- GitHub: [@sameer232152-coder](https://github.com/sameer232152-coder)
+- Repository: [QIB](https://github.com/sameer232152-coder/QIB)
 
 ---
 
-## 🔮 Future Improvements
-
-* Transformer-based autocomplete
-* Deep learning language models (LSTM/BERT/GPT)
-* Personalized suggestions
-* Multilingual support
-* Real-time prediction
-* Context-aware spell correction
-
----
-
-## 👨‍💻 Author
-
-**Sameer Pramanik**
-
-B.Tech – Computer Science & Engineering
-
-Arka Jain University
-
----
-
-## ⭐ If you found this project helpful
-
-Please consider giving this repository a **Star ⭐** and sharing your feedback.
+If you find a notebook useful, feel free to star the repository or open an issue with feedback.
